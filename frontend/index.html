@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project</title>
+</head>
+<body>
+    <h1>Users</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Username</th>
+                <th>Full Name</th>
+                <th>Role ID</th>
+            </tr>
+        </thead>
+        <tbody id = "user-table">
+
+        </tbody>
+    </table>
+    <br>
+    <input type="number" id="search-input" placeholder="Search by id" min="1" value="1">
+    <button id="search-button">Search</button>
+    <div class="user-detail-card">
+        <h2>User Details</h2>
+        <p id="id">ID: </p>
+        <p id="username">Username: </p>
+        <p id="full_name">Full Name: </p>
+    </div>
+    <script type="module" src="js/app.js"></script>
+    
+</body>
+</html>

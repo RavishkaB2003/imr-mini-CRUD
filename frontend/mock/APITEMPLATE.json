@@ -1,0 +1,243 @@
+{
+  "roles": {
+    "getAllRoles": {
+      "url": "/api/roles",
+      "method": "GET",
+      "request": null,
+      "response": {
+        "status": "success",
+        "data": [
+          {
+            "role_id": 1,
+            "role_name": "Admin"
+          }
+        ]
+      }
+    },
+    "getRoleById": {
+      "url": "/api/roles/:role_id",
+      "method": "GET",
+      "request": null,
+      "response": {
+        "status": "success",
+        "data": {
+          "role_id": 1,
+          "role_name": "Admin"
+        }
+      }
+    },
+    "createRole": {
+      "url": "/api/roles",
+      "method": "POST",
+      "request": {
+        "role_name": "string"
+      },
+      "response": {
+        "status": "success",
+        "message": "Role created successfully",
+        "data": {
+          "role_id": 2,
+          "role_name": "User"
+        }
+      }
+    },
+    "updateRole": {
+      "url": "/api/roles/:role_id",
+      "method": "PUT",
+      "request": {
+        "role_name": "string"
+      },
+      "response": {
+        "status": "success",
+        "message": "Role updated successfully",
+        "data": {
+          "role_id": 2,
+          "role_name": "Manager"
+        }
+      }
+    },
+    "deleteRole": {
+      "url": "/api/roles/:role_id",
+      "method": "DELETE",
+      "request": null,
+      "response": {
+        "status": "success",
+        "message": "Role deleted successfully"
+      }
+    }
+  },
+  "users": {
+    "getAllUsers": {
+      "url": "/api/users",
+      "method": "GET",
+      "request": null,
+      "response": {
+        "status": "success",
+        "data": [
+          {
+            "user_id": 1,
+            "username": "johndoe",
+            "full_name": "John Doe",
+            "role_id": 1
+          },
+          {
+            "user_id": 2,
+            "username": "alice",
+            "full_name": "Alice Smith",
+            "role_id": 2
+          }
+
+
+        ]
+      }
+    },
+    "getUserById": {
+      "url": "/api/users/:user_id",
+      "method": "GET",
+      "request": null,
+      "response": {
+        "status": "success",
+        "data": {
+          "user_id": 1,
+          "username": "johndoe",
+          "full_name": "John Doe",
+          "role_id": 1
+        }
+      }
+    },
+    "createUser": {
+      "url": "/api/users",
+      "method": "POST",
+      "request": {
+        "username": "string",
+        "password": "string",
+        "full_name": "string",
+        "role_id": "int"
+      },
+      "response": {
+        "status": "success",
+        "message": "User created successfully",
+        "data": {
+          "user_id": 2,
+          "username": "alice",
+          "full_name": "Alice Smith",
+          "role_id": 2
+        }
+      }
+    },
+    "updateUser": {
+      "url": "/api/users/:user_id",
+      "method": "PUT",
+      "request": {
+        "username": "string",
+        "password": "string",
+        "full_name": "string",
+        "role_id": "int"
+      },
+      "response": {
+        "status": "success",
+        "message": "User updated successfully",
+        "data": {
+          "user_id": 2,
+          "username": "alice",
+          "full_name": "Alice Smith",
+          "role_id": 2
+        }
+      }
+    },
+    "deleteUser": {
+      "url": "/api/users/:user_id",
+      "method": "DELETE",
+      "request": null,
+      "response": {
+        "status": "success",
+        "message": "User deleted successfully"
+      }
+    }
+  },
+  "customers": {
+    "getAllCustomers": {
+      "url": "/api/customers",
+      "method": "GET",
+      "request": null,
+      "response": {
+        "status": "success",
+        "data": [
+          {
+            "customer_id": 1,
+            "full_name": "Jane Doe",
+            "address": "123 Main St",
+            "phone": "1234567890",
+            "email": "jane@example.com"
+          }
+        ]
+      }
+    },
+    "getCustomerById": {
+      "url": "/api/customers/:customer_id",
+      "method": "GET",
+      "request": null,
+      "response": {
+        "status": "success",
+        "data": {
+          "customer_id": 1,
+          "full_name": "Jane Doe",
+          "address": "123 Main St",
+          "phone": "1234567890",
+          "email": "jane@example.com"
+        }
+      }
+    },
+    "createCustomer": {
+      "url": "/api/customers",
+      "method": "POST",
+      "request": {
+        "full_name": "string",
+        "address": "string",
+        "phone": "string",
+        "email": "string"
+      },
+      "response": {
+        "status": "success",
+        "message": "Customer created successfully",
+        "data": {
+          "customer_id": 2,
+          "full_name": "Bob Smith",
+          "address": "456 Elm St",
+          "phone": "0987654321",
+          "email": "bob@example.com"
+        }
+      }
+    },
+    "updateCustomer": {
+      "url": "/api/customers/:customer_id",
+      "method": "PUT",
+      "request": {
+        "full_name": "string",
+        "address": "string",
+        "phone": "string",
+        "email": "string"
+      },
+      "response": {
+        "status": "success",
+        "message": "Customer updated successfully",
+        "data": {
+          "customer_id": 2,
+          "full_name": "Bob Smith",
+          "address": "456 Elm St",
+          "phone": "0987654321",
+          "email": "bob@example.com"
+        }
+      }
+    },
+    "deleteCustomer": {
+      "url": "/api/customers/:customer_id",
+      "method": "DELETE",
+      "request": null,
+      "response": {
+        "status": "success",
+        "message": "Customer deleted successfully"
+      }
+    }
+  }
+}
